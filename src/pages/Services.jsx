@@ -5,7 +5,7 @@ import { Shield, Users, Star, Heart, Calendar, Clock, Award, Sparkles, HandHeart
 
 // Import all images from assets
 import hero1Img from "../assets/hero.png";
-import service1Img from "../assets/service21.jpg";
+import service1Img from "../assets/service21.png";
 import service2Img from "../assets/hero2.jpeg";
 import securityImg from "../assets/service2.jpeg";
 import presidentImg from "../assets/presidente.png";

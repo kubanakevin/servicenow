@@ -8,18 +8,18 @@ import aboutImg from "../assets/about1.jpeg";
 
 // hero images
 import hero1Img from "../assets/hero.png";
-import hero2Img from "../assets/service21.JPG";
+import hero2Img from "../assets/service21.png";
 
 // extra main image
-import photoImg from "../assets/service21.JPG";
+import photoImg from "../assets/service21.png";
 
 // services
-import service1Img from "../assets/service21.JPG";
-import service2Img from "../assets/service21.JPG";
+import service1Img from "../assets/service21.png";
+import service2Img from "../assets/service21.png";
 import service3Img from "../assets/icon.png";
 
 // security
-import securityImg from "../assets/service21.JPG";
+import securityImg from "../assets/service21.png";
 
 // About section second image
 const about2Img = aboutImg;
