@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 import { useState } from "react";
 
 // Import images
-import hero1Img from "../assets/hero.JPG";
+import hero1Img from "../assets/hero.png";
 
 function BookUs() {
   const [formData, setFormData] = useState({

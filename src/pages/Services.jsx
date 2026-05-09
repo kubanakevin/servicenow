@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 import { Shield, Users, Star, Heart, Calendar, Clock, Award, Sparkles, HandHeart, Phone, Mail, ChevronRight, MapPin } from "lucide-react";
 
 // Import all images from assets
-import hero1Img from "../assets/hero.JPG";
+import hero1Img from "../assets/hero.png";
 import service1Img from "../assets/service21.jpg";
 import service2Img from "../assets/hero2.jpeg";
 import securityImg from "../assets/service2.jpeg";

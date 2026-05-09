@@ -7,7 +7,7 @@ import { useState } from "react";
 import aboutImg from "../assets/about1.jpeg";
 
 // hero images
-import hero1Img from "../assets/hero.JPG";
+import hero1Img from "../assets/hero.png";
 import hero2Img from "../assets/service21.JPG";
 
 // extra main image

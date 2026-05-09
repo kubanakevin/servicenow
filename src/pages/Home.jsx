@@ -6,7 +6,7 @@ import { Calendar, Users, Award, Star, Heart, Shield, Sparkles, Clock, ChevronRi
 
 // Import all images from assets
 import aboutImg from "../assets/about1.jpeg";
-import hero1Img from "../assets/hero.JPG";
+import hero1Img from "../assets/hero.png";
 import hero2Img from "../assets/hero2.jpeg";
 import presidentImg from "../assets/presidente.png";
 // Testimonial avatars (replace with actual African professional images)

@@ -5,7 +5,7 @@ import { Shield, Award, Heart, Star, Users, Calendar, MapPin, Phone, Mail, Chevr
 
 // Import all images from assets
 import aboutImg from "../assets/about1.jpeg";
-import hero1Img from "../assets/hero.JPG";
+import hero1Img from "../assets/hero.png";
 import hero2Img from "../assets/hero2.jpeg";
 import presidentImg from "../assets/presidente.png";
 
